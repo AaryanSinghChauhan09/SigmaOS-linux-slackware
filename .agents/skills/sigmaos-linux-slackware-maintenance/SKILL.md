@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-slackware-maintenance
-description: Maintain SigmaOS-linux-slackware (system): SigmaOS component: SigmaOS-linux-slackware
+description: "Maintain SigmaOS-linux-slackware (system): SigmaOS component: SigmaOS-linux-slackware"
 ---
 
 # SigmaOS-linux-slackware Maintenance & Parity Skill
