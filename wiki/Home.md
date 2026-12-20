@@ -1,6 +1,6 @@
 # SigmaOS-linux-slackware
 
-SigmaOS component: SigmaOS-linux-slackware
+Linux distribution persona for SigmaOS.
 
 ## Overview
 
